@@ -10,15 +10,15 @@
          "data" : [
             [
                "Perl",
-               20906
+               20950
             ],
             [
                "Raku",
-               11146
+               11180
             ],
             [
                "Blog",
-               7643
+               7656
             ]
          ],
          "dataLabels" : {
@@ -37,7 +37,7 @@
       }
    ],
    "subtitle" : {
-      "text" : "Last updated at 2026-12-18 14:35:52 GMT"
+      "text" : "Last updated at 2026-12-25 18:18:08 GMT"
    },
    "title" : {
       "text" : "The Weekly Challenge Contributions [2019 - 2026]"

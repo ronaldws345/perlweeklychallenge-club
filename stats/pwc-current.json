@@ -77,20 +77,6 @@
                   1
                ]
             ],
-            "id" : "Jorg Sommrey",
-            "name" : "Jorg Sommrey"
-         },
-         {
-            "data" : [
-               [
-                  "Perl",
-                  2
-               ],
-               [
-                  "Blog",
-                  1
-               ]
-            ],
             "id" : "Lubos Kolouch",
             "name" : "Lubos Kolouch"
          },
@@ -145,20 +131,6 @@
             ],
             "id" : "Peter Meszaros",
             "name" : "Peter Meszaros"
-         },
-         {
-            "data" : [
-               [
-                  "Perl",
-                  2
-               ],
-               [
-                  "Blog",
-                  1
-               ]
-            ],
-            "id" : "Robbie Hatley",
-            "name" : "Robbie Hatley"
          },
          {
             "data" : [
@@ -242,11 +214,6 @@
                "y" : 2
             },
             {
-               "drilldown" : "Jorg Sommrey",
-               "name" : "Jorg Sommrey",
-               "y" : 3
-            },
-            {
                "drilldown" : "Lubos Kolouch",
                "name" : "Lubos Kolouch",
                "y" : 3
@@ -272,11 +239,6 @@
                "y" : 2
             },
             {
-               "drilldown" : "Robbie Hatley",
-               "name" : "Robbie Hatley",
-               "y" : 3
-            },
-            {
                "drilldown" : "Roger Bell_West",
                "name" : "Roger Bell_West",
                "y" : 4
@@ -292,14 +254,14 @@
                "y" : 2
             }
          ],
-         "name" : "The Weekly Challenge - 404"
+         "name" : "The Weekly Challenge - 405"
       }
    ],
    "subtitle" : {
-      "text" : "[Champions: 15] Last updated at 2026-12-18 14:35:52 GMT"
+      "text" : "[Champions: 13] Last updated at 2026-12-25 18:18:08 GMT"
    },
    "title" : {
-      "text" : "The Weekly Challenge - 404"
+      "text" : "The Weekly Challenge - 405"
    },
    "tooltip" : {
       "followPointer" : 1,

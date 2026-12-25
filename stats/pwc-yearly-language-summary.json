@@ -8,15 +8,15 @@
             "data" : [
                [
                   "Perl",
-                  2267
+                  2302
                ],
                [
                   "Raku",
-                  1048
+                  1072
                ],
                [
                   "Blog",
-                  817
+                  826
                ]
             ],
             "id" : "2026",
@@ -80,15 +80,15 @@
             "data" : [
                [
                   "Perl",
-                  2840
+                  2842
                ],
                [
                   "Raku",
-                  1614
+                  1616
                ],
                [
                   "Blog",
-                  1030
+                  1031
                ]
             ],
             "id" : "2022",
@@ -116,15 +116,15 @@
             "data" : [
                [
                   "Perl",
-                  2714
+                  2721
                ],
                [
                   "Raku",
-                  1726
+                  1734
                ],
                [
                   "Blog",
-                  827
+                  830
                ]
             ],
             "id" : "2020",
@@ -169,7 +169,7 @@
             {
                "drilldown" : "2026",
                "name" : "2026",
-               "y" : 4132
+               "y" : 4200
             },
             {
                "drilldown" : "2025",
@@ -189,7 +189,7 @@
             {
                "drilldown" : "2022",
                "name" : "2022",
-               "y" : 5484
+               "y" : 5489
             },
             {
                "drilldown" : "2021",
@@ -199,7 +199,7 @@
             {
                "drilldown" : "2020",
                "name" : "2020",
-               "y" : 5267
+               "y" : 5285
             },
             {
                "drilldown" : "2019",
@@ -211,7 +211,7 @@
       }
    ],
    "subtitle" : {
-      "text" : "Click the columns to drilldown the language breakdown. Last updated at 2026-12-18 14:35:52 GMT"
+      "text" : "Click the columns to drilldown the language breakdown. Last updated at 2026-12-25 18:18:08 GMT"
    },
    "title" : {
       "text" : "The Weekly Challenge Language"
