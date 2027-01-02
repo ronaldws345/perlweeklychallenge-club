@@ -1,0 +1,64 @@
+--[[
+Implemented with Luan programmimg language,
+minimalist variant of Lua.
+https://www.luan.software/
+]]
+
+local Luan = require "luan:Luan.luan"
+local ipairs = Luan.ipairs
+local error = Luan.error
+local Table = require "luan:Table.luan"
+local Io = require "luan:Io.luan"
+local print = Io.print
+local String = require "luan:String.luan"
+local substr = String.sub
+
+local Tap = require "file:Tap.ln"
+local ok = Tap.ok
+
+local english_lower_letter_rx = String.regex('^[a-z]*$')
+local function abbrev_len(s)
+    if Luan.type(s) ~= "string" then
+        error("invalid parameter to remove_vowels - must be string")
+    end
+    if not english_lower_letter_rx.matches(s) then
+        error("invalid parameter to remove_vowels - must be lower case letters")
+    end
+
+    local len_m2 = #s -2
+    if len_m2 > 0 then
+        return substr(s, 1, 1) .. len_m2 .. substr(s, -1)
+    else
+        return s
+    end
+end
+
+local examples = {
+    { ["in"] = "a",          out = "a"     },
+    { ["in"] = "dig",        out = "d1g"   },
+    { ["in"] = "internationalization",   out = "i18n" },
+    { ["in"] = "weekly",     out = "w4y"   },
+    { ["in"] = "luan",       out = "l2n"   },
+    { ["in"] = "challenge",  out = "c7e"   },
+}
+
+for i, t in ipairs(examples) do
+    local abbrev = abbrev_len(t[ "in" ])
+--    print(t[ "in" ] .. ":" .. t[ "out" ] .. ":" .. nv)
+    ok(abbrev == t[ "out" ], t[ "in" ] .. ':' .. t[ 'out' ])
+end
+
+local invalid_param = Table.pack("345", nil, "can't")
+
+local range = Luan.range
+local invalid_rx = String.regex("^invalid parameter");
+for i in range(1, invalid_param.n) do
+    local p = invalid_param[ i ]
+    local e1 = ""
+    try abbrev_len(p)
+    catch e
+        e1 = e.message
+    end
+
+    ok(invalid_rx.matches(e1), 'invalid test')
+end
